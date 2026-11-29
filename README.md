@@ -25,5 +25,5 @@ Le plug-in Revit de **Claude Assistant** : un panneau ancrable de Revit qui conv
 
 ## Licence
 
-Copyright © 2026 Aggio Labs. Tous droits réservés. Voir [LICENSE](LICENSE).
+Copyright © 2026 Aggio Labs. Distribué sous la licence publique générale GNU, version 3 ([GPL v3](LICENSE)) : chacun peut utiliser, modifier et redistribuer ce code, à condition que toute version distribuée reste sous GPL v3 avec son code source.
 
