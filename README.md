@@ -1,29 +1,31 @@
-# Claude Assistant pour Revit
+# Claude Assistant for Revit
 
-Le plug-in Revit de **Claude Assistant** : un panneau ancrable de Revit qui converse avec **Claude** à propos du modèle ouvert, sur le même cœur que le plug-in AutoCAD.
+**English** · [Français](README.fr.md)
 
-> **État : prévu.** Ce plug-in vient après celui d'AutoCAD ([ClaudeAssistant-forAutocad](https://github.com/Aggio-Labs/ClaudeAssistant-forAutocad)). Ce dépôt est réservé pour lui.
+The Revit plug-in of **Claude Assistant**: a Revit dockable pane that chats with **Claude** about the open model, on the same core as the AutoCAD plug-in.
 
-## Ce qui est prévu
+> **Status: planned.** This plug-in comes after the AutoCAD one ([ClaudeAssistant-forAutocad](https://github.com/Aggio-Labs/ClaudeAssistant-forAutocad)). This repository is reserved for it.
 
-- **Un panneau ancrable** de Revit pour la conversation, avec un bouton du ruban.
-- **Des lectures libres** du modèle et **des écritures approuvées** une à une par l'utilisateur, faites dans une transaction de Revit (`ExternalEvent`) et annulables.
-- **Le même cœur** ([ClaudeAssistant-Core](https://github.com/Aggio-Labs/ClaudeAssistant-Core)) : Claude Code connecté par l'utilisateur avec son propre compte, isolé, et un serveur MCP local (`aggiolabs-revit`) avec un jeton par session.
+## What is planned
 
-## Ce qui en sortira
+- **A Revit dockable pane** for the conversation, with a ribbon button.
+- **Free reads** of the model and **writes approved** one by one by the user, made in a Revit transaction (`ExternalEvent`) and undoable.
+- **The same core** ([ClaudeAssistant-Core](https://github.com/Aggio-Labs/ClaudeAssistant-Core)): Claude Code signed in by the user with their own account, isolated, and a local MCP server (`aggiolabs-revit`) with one token per session.
 
-`AggioLabs.Assistant.Revit.bundle` et son setup, avec ses propres identifiants : il s'installe, se met à jour et se désinstalle sans toucher au plug-in AutoCAD.
+## What it will produce
 
-## La famille Claude Assistant
+`AggioLabs.Assistant.Revit.bundle` and its setup, with identifiers of its own: it installs, updates and uninstalls without touching the AutoCAD plug-in.
 
-| Dépôt | Rôle |
+## The Claude Assistant family
+
+| Repository | Role |
 |---|---|
-| [ClaudeAssistant-Core](https://github.com/Aggio-Labs/ClaudeAssistant-Core) | Le cœur commun, sans dépendance à un logiciel d'Autodesk |
-| [ClaudeAssistant-forAutocad](https://github.com/Aggio-Labs/ClaudeAssistant-forAutocad) | Le plug-in AutoCAD |
-| [ClaudeAssistant-forRevit](https://github.com/Aggio-Labs/ClaudeAssistant-forRevit) | Le plug-in Revit (plus tard) |
-| [Autodesk-forClaudeAssistant](https://github.com/Aggio-Labs/Autodesk-forClaudeAssistant) | Le plugin de l'annuaire de Claude |
+| [ClaudeAssistant-Core](https://github.com/Aggio-Labs/ClaudeAssistant-Core) | The shared core, independent of any Autodesk software |
+| [ClaudeAssistant-forAutocad](https://github.com/Aggio-Labs/ClaudeAssistant-forAutocad) | The AutoCAD plug-in |
+| [ClaudeAssistant-forRevit](https://github.com/Aggio-Labs/ClaudeAssistant-forRevit) | The Revit plug-in (later) |
+| [Autodesk-forClaudeAssistant](https://github.com/Aggio-Labs/Autodesk-forClaudeAssistant) | The Claude directory plugin |
 
-## Licence
+## License
 
-Copyright © 2026 Aggio Labs. Distribué sous la licence publique générale GNU, version 3 ([GPL v3](LICENSE)) : chacun peut utiliser, modifier et redistribuer ce code, à condition que toute version distribuée reste sous GPL v3 avec son code source.
+Copyright © 2026 Aggio Labs. Released under the GNU General Public License, version 3 ([GPL v3](LICENSE)): anyone may use, modify and redistribute this code, provided that any distributed version stays under GPL v3 with its source code.
 
