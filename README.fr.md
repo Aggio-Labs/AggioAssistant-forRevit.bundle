@@ -1,8 +1,8 @@
-# Assistant pour Revit
+# Aggio Assistant pour Revit
 
 [English](README.md) · **Français**
 
-Le plug-in Revit de l'**Assistant Aggio Labs** : un panneau ancrable de Revit qui converse avec **Claude** à propos du modèle ouvert, sur le même cœur que le plug-in AutoCAD.
+Le plug-in Revit d'**Aggio Assistant** : un panneau ancrable de Revit qui converse avec **Claude** à propos du modèle ouvert, sur le même cœur que le plug-in AutoCAD.
 
 > **État : prévu.** Ce plug-in vient après celui d'AutoCAD ([Assistant-forAutocad](https://github.com/Aggio-Labs/Assistant-forAutocad)). Ce dépôt est réservé pour lui.
 
@@ -16,7 +16,7 @@ Le plug-in Revit de l'**Assistant Aggio Labs** : un panneau ancrable de Revit qu
 
 `AggioLabs.Assistant.Revit.bundle` et son setup, avec ses propres identifiants : il s'installe, se met à jour et se désinstalle sans toucher au plug-in AutoCAD.
 
-## La famille de l'Assistant Aggio Labs
+## La famille Aggio Assistant
 
 | Dépôt | Rôle |
 |---|---|
