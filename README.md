@@ -23,7 +23,7 @@ The Revit plug-in of **Claude Assistant**: a Revit dockable pane that chats with
 | [Assistant-Core](https://github.com/Aggio-Labs/Assistant-Core) | The shared core, independent of any Autodesk software |
 | [Assistant-forAutocad](https://github.com/Aggio-Labs/Assistant-forAutocad) | The AutoCAD plug-in |
 | [Assistant-forRevit](https://github.com/Aggio-Labs/Assistant-forRevit) | The Revit plug-in (later) |
-| [Autodesk-forAggioLabsAssistant](https://github.com/Aggio-Labs/Autodesk-forAggioLabsAssistant) | The Claude directory plugin |
+| [AutodeskConnector-forClaude](https://github.com/Aggio-Labs/AutodeskConnector-forClaude) | The Claude directory plugin |
 
 ## License
 
