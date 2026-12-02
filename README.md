@@ -1,4 +1,4 @@
-# Claude Assistant for Revit
+# Assistant for Revit
 
 **English** · [Français](README.fr.md)
 
