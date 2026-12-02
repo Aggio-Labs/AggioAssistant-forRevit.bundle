@@ -2,7 +2,7 @@
 
 **English** · [Français](README.fr.md)
 
-The Revit plug-in of **Claude Assistant**: a Revit dockable pane that chats with **Claude** about the open model, on the same core as the AutoCAD plug-in.
+The Revit plug-in of the **Aggio Labs Assistant**: a Revit dockable pane that chats with **Claude** about the open model, on the same core as the AutoCAD plug-in.
 
 > **Status: planned.** This plug-in comes after the AutoCAD one ([Assistant-forAutocad](https://github.com/Aggio-Labs/Assistant-forAutocad)). This repository is reserved for it.
 
@@ -16,7 +16,7 @@ The Revit plug-in of **Claude Assistant**: a Revit dockable pane that chats with
 
 `AggioLabs.Assistant.Revit.bundle` and its setup, with identifiers of its own: it installs, updates and uninstalls without touching the AutoCAD plug-in.
 
-## The Claude Assistant family
+## The Aggio Labs Assistant family
 
 | Repository | Role |
 |---|---|
